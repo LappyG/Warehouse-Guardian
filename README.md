@@ -7,7 +7,7 @@ Warehouse Guardian detects when workers enter designated robot pathways to preve
 
 ## Key Features
 - **Collision Avoidance Alerts:** Real-time pose tracking to detect safety zone breaches.
-- **Hardware Optimized:** Sub-5ms inference on NVIDIA T4 using TensorRT (FP16 & INT8 quantization).
+- **Hardware Optimized:** Sub-15ms inference on NVIDIA T4 using TensorRT (FP16 & INT8 quantization).
 - **Data Analytics:** Traffic density heatmaps and safety violation logs via CSV.
 - **Resilient AI:** Robust to low-light environments and industrial sensor noise.
 - **Distance Estimation:** Pinhole camera model integration for approximate distance calculation.
